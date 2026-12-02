@@ -1,23 +1,23 @@
 id,title,units,frequency,seasonal_adjustment,full_history_from,last_updated
 CPIAUCSL,Consumer Price Index for All Urban Consumers: All Items in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1947-01-01,2026-11-10
-DFII10,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Daily,Not Seasonally Adjusted,2003-01-02,2026-11-23
-T10YIE,10-Year Breakeven Inflation Rate,Percent,Daily,Not Seasonally Adjusted,2003-01-02,2026-11-20
-PCEPI,Personal Consumption Expenditures: Chain-type Price Index,Index 2017=100,Monthly,Seasonally Adjusted,1959-01-01,2026-10-29
+DFII10,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Daily,Not Seasonally Adjusted,2003-01-02,2026-12-01
+T10YIE,10-Year Breakeven Inflation Rate,Percent,Daily,Not Seasonally Adjusted,2003-01-02,2026-11-30
 CPILFESL,Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1957-01-01,2026-11-10
-T5YIE,5-Year Breakeven Inflation Rate,Percent,Daily,Not Seasonally Adjusted,2003-01-02,2026-11-20
-T5YIFR,"5-Year, 5-Year Forward Inflation Expectation Rate",Percent,Daily,Not Seasonally Adjusted,2003-01-02,2026-11-20
+T5YIE,5-Year Breakeven Inflation Rate,Percent,Daily,Not Seasonally Adjusted,2003-01-02,2026-11-30
 CORESTICKM159SFRBATL,Sticky Price Consumer Price Index less Food and Energy,Percent Change from Year Ago,Monthly,Seasonally Adjusted,1967-12-01,2026-11-10
 CPIAUCNS,Consumer Price Index for All Urban Consumers: All Items in U.S. City Average,Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1913-01-01,2026-11-10
+PCEPI,Personal Consumption Expenditures: Chain-type Price Index,Index 2017=100,Monthly,Seasonally Adjusted,1959-01-01,2026-11-25
+T5YIFR,"5-Year, 5-Year Forward Inflation Expectation Rate",Percent,Daily,Not Seasonally Adjusted,2003-01-02,2026-11-30
 PPIACO,Producer Price Index by Commodity: All Commodities,Index 1982=100,Monthly,Not Seasonally Adjusted,1913-01-01,2026-11-13
-DFII5,"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Daily,Not Seasonally Adjusted,2003-01-02,2026-11-23
+DFII5,"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Daily,Not Seasonally Adjusted,2003-01-02,2026-12-01
 CUUR0000SA0R,Consumer Price Index for All Urban Consumers: Purchasing Power of the Consumer Dollar in U.S. City Average,Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1913-01-01,2026-11-10
 CPIMEDNS,Consumer Price Index for All Urban Consumers: Medical Care in U.S. City Average,Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1935-03-01,2026-11-10
 CUSR0000SETA02,Consumer Price Index for All Urban Consumers: Used Cars and Trucks in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1953-01-01,2026-11-10
-GDPDEF,Gross Domestic Product: Implicit Price Deflator,Index 2017=100,Quarterly,Seasonally Adjusted,1947-01-01,2026-10-29
 PCU325211325211,Producer Price Index by Industry: Plastics Material and Resin Manufacturing,Index Dec 1980=100,Monthly,Not Seasonally Adjusted,1976-06-01,2026-11-13
-USSTHPI,All-Transactions House Price Index for the United States,Index 1980:Q1=100,Quarterly,Not Seasonally Adjusted,1975-01-01,2026-08-25
 WPUSI012011,Producer Price Index by Commodity: Special Indexes: Construction Materials,Index 1982=100,Monthly,Not Seasonally Adjusted,1947-01-01,2026-11-13
-DFII30,"Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Daily,Not Seasonally Adjusted,2010-02-22,2026-11-23
+DFII30,"Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Daily,Not Seasonally Adjusted,2010-02-22,2026-12-01
+GDPDEF,Gross Domestic Product: Implicit Price Deflator,Index 2017=100,Quarterly,Seasonally Adjusted,1947-01-01,2026-11-25
+USSTHPI,All-Transactions House Price Index for the United States,Index 1980:Q1=100,Quarterly,Not Seasonally Adjusted,1975-01-01,2026-11-24
 EXPINF1YR,1-Year Expected Inflation,Percent,Monthly,Not Seasonally Adjusted,1982-01-01,2026-11-10
 MEDCPIM158SFRBCLE,Median Consumer Price Index,Percent Change at Annual Rate,Monthly,Seasonally Adjusted,1983-01-01,2026-11-10
 PCUOMFGOMFG,Producer Price Index by Industry: Total Manufacturing Industries,Index Dec 1984=100,Monthly,Not Seasonally Adjusted,1984-12-01,2026-11-13
@@ -40,7 +40,7 @@ WPU10170674,"Producer Price Index by Commodity: Metals and Metal Products: Steel
 CUSR0000SEHA,Consumer Price Index for All Urban Consumers: Rent of Primary Residence in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1981-01-01,2026-11-10
 CUSR0000SETG01,Consumer Price Index for All Urban Consumers: Airline Fares in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1989-01-01,2026-11-10
 CUUR0000SETA01,Consumer Price Index for All Urban Consumers: New Vehicles in U.S. City Average,Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1947-03-01,2026-11-10
-DFII20,"Market Yield on U.S. Treasury Securities at 20-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Daily,Not Seasonally Adjusted,2004-07-27,2026-11-23
+DFII20,"Market Yield on U.S. Treasury Securities at 20-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Daily,Not Seasonally Adjusted,2004-07-27,2026-12-01
 WPU081,Producer Price Index by Commodity: Lumber and Wood Products: Lumber,Index 1982=100,Monthly,Not Seasonally Adjusted,1926-01-01,2026-11-13
 CUSR0000SAH1,Consumer Price Index for All Urban Consumers: Shelter in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1953-01-01,2026-11-10
 CWUR0000SA0,Consumer Price Index for All Urban Wage Earners and Clerical Workers: All Items in U.S. City Average,Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1913-01-01,2026-11-10
@@ -57,7 +57,7 @@ PCU335313335313,Producer Price Index by Industry: Switchgear and Switchboard App
 PCU3364133641,Producer Price Index by Industry: Aerospace Product and Parts Manufacturing,Index Jun 1985=100,Monthly,Not Seasonally Adjusted,1985-06-01,2026-11-13
 WPU091405,"Producer Price Index by Commodity: Pulp, Paper, and Allied Products: Corrugated Paperboard in Sheets and Rolls, Lined and Unlined",Index 1982=100,Monthly,Not Seasonally Adjusted,1980-06-01,2026-11-13
 ATNHPIUS12420Q,"All-Transactions House Price Index for Austin-Round Rock-Georgetown, TX (MSA)",Index 1995:Q1=100,Quarterly,Not Seasonally Adjusted,1977-04-01,2026-08-25
-FII10,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Monthly,Not Seasonally Adjusted,2003-01-01,2026-11-02
+FII10,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Monthly,Not Seasonally Adjusted,2003-01-01,2026-12-01
 IR,Import Price Index (End Use): All Commodities,Index 2000=100,Monthly,Not Seasonally Adjusted,1982-09-01,2026-11-17
 PCU325311325311,Producer Price Index by Industry: Nitrogenous Fertilizer Manufacturing,Index Dec 1979=100,Monthly,Not Seasonally Adjusted,1975-12-01,2026-11-13
 PCU335311335311P,Producer Price Index by Industry: Electric Power and Specialty Transformer Manufacturing: Primary Products,Index Jun 1981=100,Monthly,Not Seasonally Adjusted,1981-06-01,2026-11-13
@@ -68,7 +68,6 @@ WPU0613020T1,Producer Price Index by Commodity: Chemicals and Allied Products: S
 WPU07110224,"Producer Price Index by Commodity: Rubber and Plastic Products: Synthetic Rubber, Including Styrene-Butadiene Rubber (SBR) and Ethylene Propylene",Index Jun 2003=100,Monthly,Not Seasonally Adjusted,2003-06-01,2026-11-13
 WPU10,Producer Price Index by Commodity: Metals and Metal Products,Index 1982=100,Monthly,Not Seasonally Adjusted,1926-01-01,2026-11-13
 WPU11,Producer Price Index by Commodity: Machinery and Equipment,Index 1982=100,Monthly,Not Seasonally Adjusted,1939-01-01,2026-11-13
-A191RI1Q225SBEA,Gross Domestic Product: Implicit Price Deflator,Percent Change from Preceding Period,Quarterly,Seasonally Adjusted Annual Rate,1947-04-01,2026-10-29
 CUSR0000SETA01,Consumer Price Index for All Urban Consumers: New Vehicles in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1953-01-01,2026-11-10
 FLSTHPI,All-Transactions House Price Index for Florida,Index 1980:Q1=100,Quarterly,Not Seasonally Adjusted,1975-01-01,2026-08-25
 WPU101704,"Producer Price Index by Commodity: Metals and Metal Products: Hot Rolled Steel Bars, Plates, and Structural Shapes",Index Jun 1982=100,Monthly,Not Seasonally Adjusted,1982-06-01,2026-11-13
@@ -85,10 +84,11 @@ CUSR0000SETB01,Consumer Price Index for All Urban Consumers: Gasoline (All Types
 WPU102505,Producer Price Index by Commodity: Metals and Metal Products: Titanium and Titanium-Base Alloy Mill Shapes,Index 1982=100,Monthly,Not Seasonally Adjusted,1971-01-01,2026-11-13
 WPU801,Producer Price Index by Commodity: Construction (Partial): New Nonresidential Building Construction,Index Jun 2009=100,Monthly,Not Seasonally Adjusted,2009-06-01,2026-11-13
 WPUSI019011,Producer Price Index by Commodity: Special Indexes: Copper and Copper Products,Index 1982=100,Monthly,Not Seasonally Adjusted,1967-01-01,2026-11-13
+FII5,"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Monthly,Not Seasonally Adjusted,2003-01-01,2026-12-01
+HPIPONM226S,Purchase Only House Price Index for the United States,Index Jan 1991=100,Monthly,Seasonally Adjusted,1991-01-01,2026-11-24
 PCU44414441,Producer Price Index by Industry: Building Material and Supplies Dealers,Index Dec 2003=100,Monthly,Not Seasonally Adjusted,2003-12-01,2026-11-13
 CUSR0000SEHG,Consumer Price Index for All Urban Consumers: Water and Sewer and Trash Collection Services in U.S. City Average,Index Dec 1997=100,Monthly,Seasonally Adjusted,1997-12-01,2026-11-10
 CUUR0000SA0L2,Consumer Price Index for All Urban Consumers: All Items Less Shelter in U.S. City Average,Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1935-03-01,2026-11-10
-DLTIIT,"Treasury Long-Term Average (Over 10 Years), Inflation-Indexed",Percent,Daily,Not Seasonally Adjusted,2000-01-03,2026-11-23
 PCU484484,Producer Price Index by Industry: Truck Transportation,Index Dec 2003=100,Monthly,Not Seasonally Adjusted,2003-12-01,2026-11-13
 T20YIEM,20-year Breakeven Inflation Rate,Percent,Monthly,Not Seasonally Adjusted,2004-07-01,2026-11-02
 WPU01190102,Producer Price Index by Commodity: Farm Products: Almonds,Index Dec 1991=100,Monthly,Not Seasonally Adjusted,1991-12-01,2026-11-13
@@ -97,7 +97,7 @@ WPU10230103,Producer Price Index by Commodity: Metals and Metal Products: Yellow
 WPU10260314,Producer Price Index by Commodity: Metals and Metal Products: Copper Wire and Cable,Index Dec 1986=100,Monthly,Not Seasonally Adjusted,1986-12-01,2026-11-13
 WPU117409,"Producer Price Index by Commodity: Machinery and Equipment: Power and Distribution Transformers, Except Parts",Index Dec 1999=100,Monthly,Not Seasonally Adjusted,1999-12-01,2026-11-13
 CPIFABSL,Consumer Price Index for All Urban Consumers: Food and Beverages in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1967-01-01,2026-11-10
-FII5,"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Monthly,Not Seasonally Adjusted,2003-01-01,2026-11-02
+DLTIIT,"Treasury Long-Term Average (Over 10 Years), Inflation-Indexed",Percent,Daily,Not Seasonally Adjusted,2000-01-03,2026-12-01
 PCU325211325211P,Producer Price Index by Industry: Plastics Material and Resin Manufacturing: Primary Products,Index Dec 1980=100,Monthly,Not Seasonally Adjusted,1947-01-01,2026-11-13
 PCU3272132721,Producer Price Index by Industry: Glass and Glass Product Manufacturing,Index Dec 2003=100,Monthly,Not Seasonally Adjusted,2003-12-01,2026-11-13
 PCU333132333132,Producer Price Index by Industry: Oil and Gas Field Machinery and Equipment Manufacturing,Index Dec 1980=100,Monthly,Not Seasonally Adjusted,1965-01-01,2026-11-13
@@ -115,15 +115,16 @@ WPU06,Producer Price Index by Commodity: Chemicals and Allied Products,Index 198
 BOGZ1FL073161113Q,"Interest Rates and Price Indexes; 10-Year Treasury Yield, Level",Percent,"Quarterly, End of Period",Not Seasonally Adjusted,1962-01-01,2026-09-11
 CPIHOSNS,Consumer Price Index for All Urban Consumers: Housing in U.S. City Average,Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1967-01-01,2026-11-10
 CUSR0000SEHC,Consumer Price Index for All Urban Consumers: Owners' Equivalent Rent of Residences in U.S. City Average,Index Dec 1982=100,Monthly,Seasonally Adjusted,1983-01-01,2026-11-10
+DFII7,"Market Yield on U.S. Treasury Securities at 7-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Daily,Not Seasonally Adjusted,2003-01-02,2026-12-01
 PCU236211236211,Producer Price Index by Industry: New Industrial Building Construction,Index Jun 2007=100,Monthly,Not Seasonally Adjusted,2007-06-01,2026-11-13
 PCU325510325510,Producer Price Index by Industry: Paint and Coating Manufacturing,Index Jun 1983=100,Monthly,Not Seasonally Adjusted,1983-06-01,2026-11-13
 PCU3313133131,Producer Price Index by Industry: Alumina and Aluminum Production and Processing,Index Dec 2003=100,Monthly,Not Seasonally Adjusted,2003-12-01,2026-11-13
 PCU334334,Producer Price Index by Industry: Computer and Electronic Product Manufacturing,Index Dec 2003=100,Monthly,Not Seasonally Adjusted,2003-12-01,2026-11-13
 WPU06790918,"Producer Price Index by Commodity: Chemicals and Allied Products: Carbon Black, All Processes",Index Dec 1983=100,Monthly,Not Seasonally Adjusted,1983-12-01,2026-11-13
 WPU102501,Producer Price Index by Commodity: Metals and Metal Products: Aluminum Mill Shapes,Index 1982=100,Monthly,Not Seasonally Adjusted,1947-01-01,2026-11-13
+A191RI1Q225SBEA,Gross Domestic Product: Implicit Price Deflator,Percent Change from Preceding Period,Quarterly,Seasonally Adjusted Annual Rate,1947-04-01,2026-11-25
 CRESTKCPIXSLTRM159SFRBATL,"Sticky Price Consumer Price Index less Food, Energy, and Shelter",Percent Change from Year Ago,Monthly,Seasonally Adjusted,1967-12-01,2026-11-10
 CUSR0000SAM2,Consumer Price Index for All Urban Consumers: Medical Care Services in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1956-01-01,2026-11-10
-HPIPONM226S,Purchase Only House Price Index for the United States,Index Jan 1991=100,Monthly,Seasonally Adjusted,1991-01-01,2026-10-27
 PCU311311,Producer Price Index by Industry: Food Manufacturing,Index Dec 1984=100,Monthly,Not Seasonally Adjusted,1984-12-01,2026-11-13
 PCU3241213241210131,"Producer Price Index by Industry: Asphalt Paving Mixture and Block Manufacturing: Asphalt and Tar Paving Mixture (Excluding Liquid), Including Bitumen or Asphalt Concrete, Asphalt Paving Cement",Index Dec 2004=100,Monthly,Not Seasonally Adjusted,2004-12-01,2026-11-13
 PCU334413334413A,"Producer Price Index by Industry: Semiconductor and Related Device Manufacturing: Other Semiconductor Devices, Including Transistors, Diodes, and Semiconductor Parts Such as Wafers",Index Jun 1981=100,Monthly,Not Seasonally Adjusted,1976-06-01,2026-11-13
@@ -135,7 +136,6 @@ WPU0811,Producer Price Index by Commodity: Lumber and Wood Products: Softwood Lu
 WPU10250162,"Producer Price Index by Commodity: Metals and Metal Products: Extruded Aluminum Shapes, Including Rod, Bar, and Wire",Index Dec 2004=100,Monthly,Not Seasonally Adjusted,2004-12-01,2026-11-13
 ATNHPIUS41884Q,"All-Transactions House Price Index for San Francisco-San Mateo-Redwood City, CA (MSAD)",Index 1995:Q1=100,Quarterly,Not Seasonally Adjusted,1975-04-01,2026-08-25
 CUURA101SA0,"Consumer Price Index for All Urban Consumers: All Items in New York-Newark-Jersey City, NY-NJ-PA (CBSA)",Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1914-12-01,2026-10-14
-DFII7,"Market Yield on U.S. Treasury Securities at 7-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Daily,Not Seasonally Adjusted,2003-01-02,2026-11-23
 PCU32543254,Producer Price Index by Industry: Pharmaceutical and Medicine Manufacturing,Index Dec 1984=100,Monthly,Not Seasonally Adjusted,1984-12-01,2026-11-13
 PCU33123312,Producer Price Index by Industry: Steel Product Manufacturing from Purchased Steel,Index Dec 2003=100,Monthly,Not Seasonally Adjusted,2003-12-01,2026-11-13
 PCU3331313331319,Producer Price Index by Industry: Mining Machinery and Equipment Manufacturing: Parts and Attachments for Mining Machinery and Equipment (Sold Separately),Index Jun 1981=100,Monthly,Not Seasonally Adjusted,1981-06-01,2026-11-13
@@ -167,10 +167,12 @@ WPU09141107,"Producer Price Index by Commodity: Pulp, Paper, and Allied Products
 ATNHPIUS38060Q,"All-Transactions House Price Index for Phoenix-Mesa-Chandler, AZ (MSA)",Index 1995:Q1=100,Quarterly,Not Seasonally Adjusted,1977-04-01,2026-08-25
 ATNHPIUS42644Q,"All-Transactions House Price Index for Seattle-Bellevue-Kent, WA (MSAD)",Index 1995:Q1=100,Quarterly,Not Seasonally Adjusted,1975-07-01,2026-08-25
 CUSR0000SASLE,Consumer Price Index for All Urban Consumers: Services Less Energy Services in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1967-01-01,2026-11-10
+GDPCTPI,Gross Domestic Product: Chain-type Price Index,Index 2017=100,Quarterly,Seasonally Adjusted,1947-01-01,2026-11-25
 PCU325412325412,Producer Price Index by Industry: Pharmaceutical Preparation Manufacturing,Index Jun 1981=100,Monthly,Not Seasonally Adjusted,1981-06-01,2026-11-13
 PCU332332,Producer Price Index by Industry: Fabricated Metal Product Manufacturing,Index Dec 1984=100,Monthly,Not Seasonally Adjusted,1984-12-01,2026-11-13
 PCU4841214841212,"Producer Price Index by Industry: General Freight Trucking, Long-Distance Truckload: General Freight Trucking, Long-Distance, Truckload",Index Jun 1992=100,Monthly,Not Seasonally Adjusted,1992-06-01,2026-11-13
 PPIIDC,Producer Price Index by Commodity: Industrial Commodities,Index 1982=100,Monthly,Not Seasonally Adjusted,1913-01-01,2026-11-13
+WFII10,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,"Weekly, Ending Friday",Not Seasonally Adjusted,2003-01-03,2026-11-30
 WPU061303024,Producer Price Index by Commodity: Chemicals and Allied Products: Sodium Hydroxide (Caustic Soda),Index Dec 2007=100,Monthly,Not Seasonally Adjusted,2007-12-01,2026-11-13
 WPU091301,"Producer Price Index by Commodity: Pulp, Paper, and Allied Products: Writing and Printing Papers",Index 1982=100,Monthly,Not Seasonally Adjusted,1947-01-01,2026-11-13
 WPU551,Producer Price Index by Commodity: Repair and Maintenance Services (Partial): Commercial and Industrial Machinery and Equipment Repair and Maintenance,Index Mar 2009=100,Monthly,Not Seasonally Adjusted,2009-03-01,2026-11-13
@@ -181,7 +183,6 @@ IQ,Export Price Index (End Use): All Commodities,Index 2000=100,Monthly,Not Seas
 PCU3252113252111,Producer Price Index by Industry: Plastics Material and Resin Manufacturing: Thermoplastic Resins and Plastics Materials,Index Dec 1980=100,Monthly,Not Seasonally Adjusted,1967-01-01,2026-11-13
 PCU332911332911,Producer Price Index by Industry: Industrial Valve Manufacturing,Index Jun 1991=100,Monthly,Not Seasonally Adjusted,1991-06-01,2026-11-13
 PCU3344133441,Producer Price Index by Industry: Semiconductor and Other Electronic Component Manufacturing,Index Dec 1984=100,Monthly,Not Seasonally Adjusted,1984-12-01,2026-11-13
-WFII10,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,"Weekly, Ending Friday",Not Seasonally Adjusted,2003-01-03,2026-11-23
 WPS101,Producer Price Index by Commodity: Metals and Metal Products: Iron and Steel,Index 1982=100,Monthly,Seasonally Adjusted,1967-01-01,2026-11-13
 WPU01110205,Producer Price Index by Commodity: Farm Products: Avocados,Index Dec 1991=100,Monthly,Not Seasonally Adjusted,1991-12-01,2026-11-13
 WPU03T15M05,Producer Price Index by Commodity: Industrial Commodities Less Fuels,Index 1982=100,Monthly,Not Seasonally Adjusted,1967-01-01,2026-11-13
@@ -208,7 +209,6 @@ CORESTICKM158SFRBATL,Sticky Price Consumer Price Index less Food and Energy,Perc
 CPIHOSSL,Consumer Price Index for All Urban Consumers: Housing in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1967-01-01,2026-11-10
 CUSR0000SAF112,"Consumer Price Index for All Urban Consumers: Meats, Poultry, Fish, and Eggs in U.S. City Average",Index 1982-1984=100,Monthly,Seasonally Adjusted,1967-01-01,2026-11-10
 CUURA101SEHA,"Consumer Price Index for All Urban Consumers: Rent of Primary Residence in New York-Newark-Jersey City, NY-NJ-PA (CBSA)",Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1914-12-01,2026-10-14
-GDPCTPI,Gross Domestic Product: Chain-type Price Index,Index 2017=100,Quarterly,Seasonally Adjusted,1947-01-01,2026-10-29
 PCU333131333131,Producer Price Index by Industry: Mining Machinery and Equipment Manufacturing,Index Jun 1981=100,Monthly,Not Seasonally Adjusted,1972-12-01,2026-11-13
 PCU334413334413,Producer Price Index by Industry: Semiconductor and Related Device Manufacturing,Index Dec 1998=100,Monthly,Not Seasonally Adjusted,1967-01-01,2026-11-13
 TENEXPCHAINFRISPRE,Inflation Risk Premium,Percent,Monthly,Not Seasonally Adjusted,1982-01-01,2026-11-10
@@ -428,6 +428,7 @@ PCU33633363,Producer Price Index by Industry: Motor Vehicle Parts Manufacturing,
 PCU336611336611,Producer Price Index by Industry: Ship Building and Repairing,Index Dec 1985=100,Monthly,Not Seasonally Adjusted,1985-12-01,2026-11-13
 PCUADLVWRADLVWR,Producer Price Index by Industry: Delivery and Warehouse Industries,Index Dec 2006=100,Monthly,Not Seasonally Adjusted,2006-12-01,2026-11-13
 TRMMEANCPIM159SFRBCLE,16% Trimmed-Mean Consumer Price Index,Percent Change from Year Ago,Monthly,Seasonally Adjusted,1983-12-01,2026-11-10
+WFII5,"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,"Weekly, Ending Friday",Not Seasonally Adjusted,2003-01-03,2026-11-30
 WPU01130216,Producer Price Index by Commodity: Farm Products: Dry Onions,Index 1982=100,Monthly,Not Seasonally Adjusted,1947-01-01,2026-11-13
 WPU01130217,Producer Price Index by Commodity: Farm Products: Tomatoes,Index 1982=100,Monthly,Not Seasonally Adjusted,1947-01-01,2026-11-13
 WPU01190104,Producer Price Index by Commodity: Farm Products: Walnuts,Index Dec 1991=100,Monthly,Not Seasonally Adjusted,1991-12-01,2026-11-13
@@ -458,7 +459,6 @@ PCU332410332410,Producer Price Index by Industry: Power Boiler and Heat Exchange
 PCU33423342,Producer Price Index by Industry: Communications Equipment Manufacturing,Index Dec 1985=100,Monthly,Not Seasonally Adjusted,1985-12-01,2026-11-13
 PCU3359233592,Producer Price Index by Industry: Communication and Energy Wire and Cable Manufacturing,Index Dec 2003=100,Monthly,Not Seasonally Adjusted,2003-12-01,2026-11-13
 PPIENG,Producer Price Index by Commodity: Fuels and Related Products and Power,Index 1982=100,Monthly,Not Seasonally Adjusted,1926-01-01,2026-11-13
-WFII5,"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,"Weekly, Ending Friday",Not Seasonally Adjusted,2003-01-03,2026-11-23
 WPU01190101,Producer Price Index by Commodity: Farm Products: Pecans,Index 1982=100,Monthly,Not Seasonally Adjusted,1967-11-01,2026-11-13
 WPU01810101,Producer Price Index by Commodity: Farm Products: Alfalfa Hay,Index 1982=100,Monthly,Not Seasonally Adjusted,1947-01-01,2026-11-13
 WPU01830171,Producer Price Index by Commodity: Farm Products: Canola,Index Dec 2011=100,Monthly,Not Seasonally Adjusted,2011-12-01,2026-11-13
@@ -582,7 +582,6 @@ CUUR0000SEGA,Consumer Price Index for All Urban Consumers: Tobacco and Smoking P
 CUUR0000SS61031,Consumer Price Index for All Urban Consumers: Pet Food and Treats in U.S. City Average,Index Dec 1997=100,Monthly,Not Seasonally Adjusted,1997-12-01,2026-11-10
 CUURA423SA0,Consumer Price Index for All Urban Consumers: All Items in Seattle-Tacoma-Bellevue WA (CBSA),Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1914-12-01,2026-09-11
 EXPINF25YR,25-Year Expected Inflation,Percent,Monthly,Not Seasonally Adjusted,1982-01-01,2026-11-10
-FII30,"Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Monthly,Not Seasonally Adjusted,2010-02-01,2026-11-02
 ID3901,"Export Price Index (Harmonized System): Polymers of Ethylene, in Primary Forms",Index Jan 2025=100,Monthly,Not Seasonally Adjusted,1992-12-01,2026-11-17
 NCSTHPI,All-Transactions House Price Index for North Carolina,Index 1980:Q1=100,Quarterly,Not Seasonally Adjusted,1975-01-01,2026-08-25
 NHSTHPI,All-Transactions House Price Index for New Hampshire,Index 1980:Q1=100,Quarterly,Not Seasonally Adjusted,1975-01-01,2026-08-25
@@ -673,7 +672,6 @@ CUSR0000SAS4,Consumer Price Index for All Urban Consumers: Transportation Servic
 CUSR0000SEHF,Consumer Price Index for All Urban Consumers: Energy Services in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1947-01-01,2026-11-10
 CUSR0000SETB,Consumer Price Index for All Urban Consumers: Motor Fuel in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1967-01-01,2026-11-10
 CUUR0000SEMD,Consumer Price Index for All Urban Consumers: Hospital and Related Services in U.S. City Average,Index Dec 2024=100,Monthly,Not Seasonally Adjusted,1977-12-01,2026-11-10
-EMVMACROINFLATION,Equity Market Volatility Tracker: Macroeconomic News and Outlook: Inflation,Index,Monthly,Not Seasonally Adjusted,1985-01-01,2026-10-30
 GASTHPI,All-Transactions House Price Index for Georgia,Index 1980:Q1=100,Quarterly,Not Seasonally Adjusted,1975-01-01,2026-08-25
 IASTHPI,All-Transactions House Price Index for Iowa,Index 1980:Q1=100,Quarterly,Not Seasonally Adjusted,1975-01-01,2026-08-25
 PCU236224236224,Producer Price Index by Industry: New Health Care Building Construction,Index Jun 2012=100,Monthly,Not Seasonally Adjusted,2012-06-01,2026-11-13
@@ -724,7 +722,8 @@ CPIETRANS,Research Consumer Price Index: Transportation,Index 1982=100,Monthly,S
 CUSR0000SEEA,Consumer Price Index for All Urban Consumers: Educational Books and Supplies in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1967-01-01,2026-11-10
 CUUR0000SEGB02,"Consumer Price Index for All Urban Consumers: Cosmetics, Perfume, Bath, Nail Preparations and Implements in U.S. City Average",Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1977-12-01,2026-11-10
 CUURA316SEHA,"Consumer Price Index for All Urban Consumers: Rent of Primary Residence in Dallas-Fort Worth-Arlington, TX (CBSA)",Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1963-11-01,2026-10-14
-HPIPONM226N,Purchase Only House Price Index for the United States,Index Jan 1991=100,Monthly,Not Seasonally Adjusted,1991-01-01,2026-10-27
+FII30,"Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,Monthly,Not Seasonally Adjusted,2010-02-01,2026-12-01
+HPIPONM226N,Purchase Only House Price Index for the United States,Index Jan 1991=100,Monthly,Not Seasonally Adjusted,1991-01-01,2026-11-24
 IR21320,Import Price Index (End Use): Semiconductors,Index 2000=100,Monthly,Not Seasonally Adjusted,1984-12-01,2026-11-17
 MEDCPIM094SFRBCLE,Median Consumer Price Index,Index Dec 1982=100,Monthly,Seasonally Adjusted,1982-12-01,2026-11-10
 MESTHPI,All-Transactions House Price Index for Maine,Index 1980:Q1=100,Quarterly,Not Seasonally Adjusted,1975-01-01,2026-08-25
@@ -755,11 +754,13 @@ WPU10230101,"Producer Price Index by Commodity: Metals and Metal Products: No. 1
 WPU122,Producer Price Index by Commodity: Furniture and Household Durables: Commercial Furniture,Index 1982=100,Monthly,Not Seasonally Adjusted,1947-01-01,2026-11-13
 WPU1311,Producer Price Index by Commodity: Nonmetallic Mineral Products: Flat Glass,Index 1982=100,Monthly,Not Seasonally Adjusted,1967-01-01,2026-11-13
 WPUIP231200,"Producer Price Index by Commodity: Inputs to Industries: Net Inputs to New Nonresidential Construction, Excluding Capital Investment, Labor, and Imports",Index Dec 2014=100,Monthly,Not Seasonally Adjusted,2014-12-01,2026-11-13
+WSHONBIIL,"Assets: Securities Held Outright: U.S. Treasury Securities: Notes and Bonds, Inflation-Indexed: Wednesday Level",Millions of U.S. Dollars,"Weekly, As of Wednesday",Not Seasonally Adjusted,2002-12-18,2026-11-27
 ATNHPIUS27260Q,"All-Transactions House Price Index for Jacksonville, FL (MSA)",Index 1995:Q1=100,Quarterly,Not Seasonally Adjusted,1978-01-01,2026-08-25
 ATNHPIUS39900Q,"All-Transactions House Price Index for Reno, NV (MSA)",Index 1995:Q1=100,Quarterly,Not Seasonally Adjusted,1978-04-01,2026-08-25
 CUSR0000SAN,Consumer Price Index for All Urban Consumers: Nondurables in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1956-01-01,2026-11-10
 CUUR0000SEGB,Consumer Price Index for All Urban Consumers: Personal Care Products in U.S. City Average,Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1947-03-01,2026-11-10
 CUURA318SA0,"Consumer Price Index for All Urban Consumers: All Items in Houston-The Woodlands-Sugar Land, TX (CBSA)",Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1914-12-01,2026-09-11
+EMVMACROINFLATION,Equity Market Volatility Tracker: Macroeconomic News and Outlook: Inflation,Index,Monthly,Not Seasonally Adjusted,1985-01-01,2026-11-30
 IREXFUELS,Import Price Index (End Use): All Imports Excluding Fuels,Index Dec 2001=100,Monthly,Not Seasonally Adjusted,2001-12-01,2026-10-16
 MEDCPIM157SFRBCLE,Median Consumer Price Index,Percent Change,Monthly,Seasonally Adjusted,1983-01-01,2026-11-10
 MOSTHPI,All-Transactions House Price Index for Missouri,Index 1980:Q1=100,Quarterly,Not Seasonally Adjusted,1975-01-01,2026-08-25
@@ -790,7 +791,7 @@ PCU517517,Producer Price Index by Industry: Telecommunications,Index Dec 2003=10
 PCU5416154161,Producer Price Index by Industry: Management Consulting Services,Index Jun 2006=100,Monthly,Not Seasonally Adjusted,2006-06-01,2026-11-13
 PCUASHCASHC,Producer Price Index by Industry: Selected Health Care Industries,Index Dec 2006=100,Monthly,Not Seasonally Adjusted,2006-12-01,2026-11-13
 STICKCPIM158SFRBATL,Sticky Price Consumer Price Index,Percent Change at Annual Rate,Monthly,Seasonally Adjusted,1967-01-01,2026-11-10
-STLPPMLOW,Inflation Between 0 and 1.5 Percent,Probability,Monthly,Not Seasonally Adjusted,1990-01-01,2026-10-29
+STLPPMLOW,Inflation Between 0 and 1.5 Percent,Probability,Monthly,Not Seasonally Adjusted,1990-01-01,2026-11-25
 WPS114,Producer Price Index by Commodity: Machinery and Equipment: General Purpose Machinery and Equipment,Index 1982=100,Monthly,Seasonally Adjusted,1975-01-01,2026-11-13
 WPU01220501,Producer Price Index by Commodity: Farm Products: Sorghum,Index Dec 1991=100,Monthly,Not Seasonally Adjusted,1991-12-01,2026-11-13
 WPU029,Producer Price Index by Commodity: Processed Foods and Feeds: Prepared Animal Feeds,Index 1982=100,Monthly,Not Seasonally Adjusted,1947-01-01,2026-11-13
@@ -809,8 +810,6 @@ WPU45610101,Producer Price Index by Commodity: Professional Services (Partial): 
 WPUFD432,Producer Price Index by Commodity: Final Demand: Construction for Government,Index Nov 2009=100,Monthly,Not Seasonally Adjusted,2009-11-01,2026-11-13
 WPUIP231100,"Producer Price Index by Commodity: Inputs to Industries: Net Inputs to New Residential Construction, Excluding Capital Investment, Labor, and Imports",Index Dec 2014=100,Monthly,Not Seasonally Adjusted,2014-12-01,2026-11-13
 WPUIP2312001,"Producer Price Index by Commodity: Inputs to Industries: Net Inputs to Nonresidential Construction, Goods",Index Jun 2010=100,Monthly,Not Seasonally Adjusted,2010-06-01,2026-11-13
-WSHOICL,Assets: Securities Held Outright: U.S. Treasury Securities: Inflation Compensation: Wednesday Level,Millions of U.S. Dollars,"Weekly, As of Wednesday",Not Seasonally Adjusted,2002-12-18,2026-11-19
-WSHONBIIL,"Assets: Securities Held Outright: U.S. Treasury Securities: Notes and Bonds, Inflation-Indexed: Wednesday Level",Millions of U.S. Dollars,"Weekly, As of Wednesday",Not Seasonally Adjusted,2002-12-18,2026-11-19
 ATNHPIUS28940Q,"All-Transactions House Price Index for Knoxville, TN (MSA)",Index 1995:Q1=100,Quarterly,Not Seasonally Adjusted,1983-01-01,2026-08-25
 ATNHPIUS40060Q,"All-Transactions House Price Index for Richmond, VA (MSA)",Index 1995:Q1=100,Quarterly,Not Seasonally Adjusted,1976-01-01,2026-08-25
 CPIFABNS,Consumer Price Index for All Urban Consumers: Food and Beverages in U.S. City Average,Index 1982-1984=100,Monthly,Not Seasonally Adjusted,1967-01-01,2026-11-10
@@ -913,6 +912,7 @@ PCU4883204883208,Producer Price Index by Industry: Marine Cargo Handling: Moveme
 PCU5621156211,Producer Price Index by Industry: Waste Collection,Index Dec 2003=100,Monthly,Not Seasonally Adjusted,2003-12-01,2026-11-13
 PCUATTDSVATTDSV,"Producer Price Index by Industry: Services Less Trade, Transportation, and Warehousing",Index Dec 2006=100,Monthly,Not Seasonally Adjusted,2006-12-01,2026-11-13
 PPITSS,Producer Price Index by Commodity: Final Demand: Final Demand Trade Services,Index Nov 2009=100,Monthly,Seasonally Adjusted,2009-11-01,2026-10-15
+WFII30,"Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,"Weekly, Ending Friday",Not Seasonally Adjusted,2010-02-26,2026-11-30
 WPS0662,Producer Price Index by Commodity: Chemicals and Allied Products: Thermoplastic Resins and Plastics Materials,Index 1982=100,Monthly,Seasonally Adjusted,1997-01-01,2026-10-15
 WPS1178,Producer Price Index by Commodity: Machinery and Equipment: Electronic Components and Accessories,Index 1982=100,Monthly,Seasonally Adjusted,1976-01-01,2026-10-15
 WPU01110303,Producer Price Index by Commodity: Farm Products: Watermelons,Index Dec 1991=100,Monthly,Not Seasonally Adjusted,1991-12-01,2026-10-15
@@ -941,7 +941,6 @@ ATNHPIUS48900Q,"All-Transactions House Price Index for Wilmington, NC (MSA)",Ind
 CUUSA423SA0,Consumer Price Index for All Urban Consumers: All Items in Seattle-Tacoma-Bellevue WA (CBSA),Index 1982-1984=100,Semiannual,Not Seasonally Adjusted,1984-01-01,2026-07-14
 IDSTHPI,All-Transactions House Price Index for Idaho,Index 1980:Q1=100,Quarterly,Not Seasonally Adjusted,1975-01-01,2026-08-25
 MTSTHPI,All-Transactions House Price Index for Montana,Index 1980:Q1=100,Quarterly,Not Seasonally Adjusted,1975-01-01,2026-08-25
-WFII30,"Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",Percent,"Weekly, Ending Friday",Not Seasonally Adjusted,2010-02-26,2026-11-23
 WPU01110203,Producer Price Index by Commodity: Farm Products: Cherries,Index Dec 1991=100,Monthly,Not Seasonally Adjusted,1991-12-01,2026-08-13
 WPU12410329,"Producer Price Index by Commodity: Furniture and Household Durables: Household Refrigerators, Including Refrigerator-Freezer Combinations",Index Dec 2002=100,Monthly,Not Seasonally Adjusted,2002-12-01,2026-08-13
 ATNHPIUS32820Q,"All-Transactions House Price Index for Memphis, TN-MS-AR (MSA)",Index 1995:Q1=100,Quarterly,Not Seasonally Adjusted,1977-04-01,2026-08-25
@@ -958,3 +957,4 @@ WPSID62,Producer Price Index by Commodity: Intermediate Demand by Commodity Type
 CPIULFSL,Consumer Price Index for All Urban Consumers: All Items Less Food in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1947-01-01,2026-11-10
 CUSR0000SA0L5,Consumer Price Index for All Urban Consumers: All Items Less Medical Care in U.S. City Average,Index 1982-1984=100,Monthly,Seasonally Adjusted,1957-01-01,2026-11-10
 WPSFD49502,Producer Price Index by Commodity: Final Demand: Personal Consumption Goods (Finished Consumer Goods),Index 1982=100,Monthly,Seasonally Adjusted,1947-04-01,2026-11-13
+WSHOICL,Assets: Securities Held Outright: U.S. Treasury Securities: Inflation Compensation: Wednesday Level,Millions of U.S. Dollars,"Weekly, As of Wednesday",Not Seasonally Adjusted,2002-12-18,2026-11-27

@@ -1,5 +1,5 @@
 id,title,units,frequency,seasonal_adjustment,full_history_from,last_updated
-POPTHM,Population,Thousands,Monthly,Not Seasonally Adjusted,1959-01-01,2026-10-29
+POPTHM,Population,Thousands,Monthly,Not Seasonally Adjusted,1959-01-01,2026-11-25
 CNP16OV,Population Level,Thousands of Persons,Monthly,Not Seasonally Adjusted,1948-01-01,2026-11-06
 LNU00074597,"Population - With a Disability, 16 Years and over",Thousands of Persons,Monthly,Not Seasonally Adjusted,2008-06-01,2026-11-06
 POP,Total Population: All Ages including Armed Forces Overseas,Thousands,Monthly,Not Seasonally Adjusted,1952-01-01,2026-04-27

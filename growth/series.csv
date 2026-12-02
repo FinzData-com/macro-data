@@ -1,50 +1,50 @@
 id,title,units,frequency,seasonal_adjustment,full_history_from,last_updated
-GDP,Gross Domestic Product,Billions of Dollars,Quarterly,Seasonally Adjusted Annual Rate,1946-01-01,2026-10-29
-GDPC1,Real Gross Domestic Product,Billions of Chained 2017 Dollars,Quarterly,Seasonally Adjusted Annual Rate,1947-01-01,2026-10-29
-A939RX0Q048SBEA,Real gross domestic product per capita,Chained 2017 Dollars,Quarterly,Seasonally Adjusted Annual Rate,1947-01-01,2026-10-29
-A191RL1Q225SBEA,Real Gross Domestic Product,Percent Change from Preceding Period,Quarterly,Seasonally Adjusted Annual Rate,1947-04-01,2026-10-29
+GDPC1,Real Gross Domestic Product,Billions of Chained 2017 Dollars,Quarterly,Seasonally Adjusted Annual Rate,1947-01-01,2026-11-25
+GDP,Gross Domestic Product,Billions of Dollars,Quarterly,Seasonally Adjusted Annual Rate,1946-01-01,2026-11-25
+A191RL1Q225SBEA,Real Gross Domestic Product,Percent Change from Preceding Period,Quarterly,Seasonally Adjusted Annual Rate,1947-04-01,2026-11-25
 GDPPOT,Real Potential Gross Domestic Product,Billions of Chained 2017 Dollars,Quarterly,Not Seasonally Adjusted,1949-01-01,2026-02-27
+A939RX0Q048SBEA,Real gross domestic product per capita,Chained 2017 Dollars,Quarterly,Seasonally Adjusted Annual Rate,1947-01-01,2026-11-25
 NGDPSAXDCUSQ,Nominal Gross Domestic Product (GDP) for United States,Millions of Domestic Currency,Quarterly,Seasonally Adjusted,1950-01-01,2026-09-07
+STLENI,St. Louis Fed Economic News Index: Real GDP Nowcast,Percent Change at Annual Rate,Quarterly,Seasonally Adjusted Annual Rate,2013-04-01,2026-11-27
 CFNAI,Chicago Fed National Activity Index,Index,Monthly,Not Seasonally Adjusted,1967-03-01,2026-11-23
-STLENI,St. Louis Fed Economic News Index: Real GDP Nowcast,Percent Change at Annual Rate,Quarterly,Seasonally Adjusted Annual Rate,2013-04-01,2026-11-20
 NGDPRSAXDCCAQ,Real Gross Domestic Product (GDP) for Canada,Millions of Domestic Currency,Quarterly,Seasonally Adjusted,1961-01-01,2026-09-07
-GNP,Gross National Product,Billions of Dollars,Quarterly,Seasonally Adjusted Annual Rate,1939-01-01,2026-09-30
 VAPGDPMA,Value Added by Industry: Manufacturing as a Percentage of GDP,Percent,Quarterly,Not Seasonally Adjusted,2005-01-01,2026-09-30
+GNP,Gross National Product,Billions of Dollars,Quarterly,Seasonally Adjusted Annual Rate,1939-01-01,2026-11-25
 NGDPRSAXDCAUQ,Real Gross Domestic Product (GDP) for Australia,Millions of Domestic Currency,Quarterly,Seasonally Adjusted,1959-07-01,2026-09-07
-A191RO1Q156NBEA,Real Gross Domestic Product,Percent Change from Quarter One Year Ago,Quarterly,Seasonally Adjusted,1948-01-01,2026-10-29
+A191RO1Q156NBEA,Real Gross Domestic Product,Percent Change from Quarter One Year Ago,Quarterly,Seasonally Adjusted,1948-01-01,2026-11-25
 NGDPRSAXDCGBQ,Real Gross Domestic Product (GDP) for United Kingdom,Millions of Domestic Currency,Quarterly,Seasonally Adjusted,1955-01-01,2026-09-07
-A191RP1Q027SBEA,Gross Domestic Product,Percent Change from Preceding Period,Quarterly,Seasonally Adjusted Annual Rate,1947-04-01,2026-10-29
-A939RC0Q052SBEA,Gross domestic product per capita,Dollars,Quarterly,Seasonally Adjusted Annual Rate,1947-01-01,2026-10-29
 GDPC1CTM,"FOMC Summary of Economic Projections for the Growth Rate of Real Gross Domestic Product, Central Tendency, Midpoint",Fourth Quarter to Fourth Quarter Percent Change,Annual,Not Seasonally Adjusted,2007-01-01,2026-09-16
 NGDPRNSAXDCINQ,Real Gross Domestic Product (GDP) for India,Millions of Domestic Currency,Quarterly,Not Seasonally Adjusted,2004-04-01,2026-09-07
-GDI,Gross Domestic Income,Billions of Dollars,Quarterly,Seasonally Adjusted Annual Rate,1947-01-01,2026-09-30
 NGDPRSAXDCMXQ,Real Gross Domestic Product (GDP) for Mexico,Millions of Domestic Currency,Quarterly,Seasonally Adjusted,1993-01-01,2026-09-07
-NA000334Q,Gross Domestic Product,Millions of Dollars,Quarterly,Not Seasonally Adjusted,1947-01-01,2026-10-29
 NGDPRSAXDCKRQ,Real Gross Domestic Product for Republic of Korea,Millions of Domestic Currency,Quarterly,Seasonally Adjusted,1960-01-01,2026-07-27
 A006RE1Q156NBEA,Shares of gross domestic product: Gross private domestic investment,Percent,Quarterly,Not Seasonally Adjusted,1947-01-01,2026-10-29
+A191RP1Q027SBEA,Gross Domestic Product,Percent Change from Preceding Period,Quarterly,Seasonally Adjusted Annual Rate,1947-04-01,2026-11-25
+A939RC0Q052SBEA,Gross domestic product per capita,Dollars,Quarterly,Seasonally Adjusted Annual Rate,1947-01-01,2026-11-25
 BBKMGDP,Brave-Butters-Kelley Real Gross Domestic Product,Annualized Percent Change from Preceding Period,Monthly,Seasonally Adjusted,1960-01-01,2026-11-02
 NGDPPOT,Nominal Potential Gross Domestic Product,Billions of Dollars,Quarterly,Not Seasonally Adjusted,1949-01-01,2026-02-27
 NGDPRSAXDCBRQ,Real Gross Domestic Product (GDP) for Brazil,Millions of Domestic Currency,Quarterly,Seasonally Adjusted,1996-01-01,2026-09-07
-W207RC1Q156SBEA,Net saving as a percentage of gross national income,Percent,Quarterly,Seasonally Adjusted Annual Rate,1947-01-01,2026-10-01
 CARQGSP,Real Gross Domestic Product: All Industry Total in California,Millions of Chained 2017 Dollars,Quarterly,Seasonally Adjusted Annual Rate,2005-01-01,2026-09-30
 GDPC1MD,"FOMC Summary of Economic Projections for the Growth Rate of Real Gross Domestic Product, Median",Fourth Quarter to Fourth Quarter Percent Change,Annual,Not Seasonally Adjusted,2015-01-01,2026-09-16
 NGDPRSAXDCARQ,Real Gross Domestic Product for Argentina,Millions of Domestic Currency,Quarterly,Seasonally Adjusted,2004-01-01,2026-06-29
 NGDPRSAXDCIDQ,Real Gross Domestic Product (GDP) for Indonesia,Billions of Domestic Currency,Quarterly,Seasonally Adjusted,2000-01-01,2026-09-07
+PB0000091Q225SBEA,Real Average of GDP and GDI,Percent Change from Preceding Period,Quarterly,Seasonally Adjusted Annual Rate,1947-04-01,2026-11-25
 CANQGSP,Gross Domestic Product: All Industry Total in California,Millions of Dollars,Quarterly,Seasonally Adjusted Annual Rate,2005-01-01,2026-09-30
-ND000334Q,Real Gross Domestic Product,Billions of Chained 2017 Dollars,Quarterly,Not Seasonally Adjusted,2002-01-01,2026-10-29
+GDI,Gross Domestic Income,Billions of Dollars,Quarterly,Seasonally Adjusted Annual Rate,1947-01-01,2026-11-25
+NA000334Q,Gross Domestic Product,Millions of Dollars,Quarterly,Not Seasonally Adjusted,1947-01-01,2026-11-25
 CPGDPAI,Contributions to Percent Change in Real GDP by Industry: Gross Domestic Product,Percentage Points,Quarterly,Seasonally Adjusted Annual Rate,2005-04-01,2026-09-30
 NGDPRSAXDCZAQ,Real Gross Domestic Product for South Africa,Millions of Domestic Currency,Quarterly,Seasonally Adjusted,1993-01-01,2026-06-15
 NGDPNSAXDCUSQ,Nominal Gross Domestic Product (GDP) for United States,Millions of Domestic Currency,Quarterly,Not Seasonally Adjusted,1950-01-01,2026-09-07
 NGDPRSAXDCTRQ,Real Gross Domestic Product (GDP) for Republic of Türkiye,Millions of Domestic Currency,Quarterly,Seasonally Adjusted,1995-01-01,2026-10-05
 NGDPSAXDCAUQ,Nominal Gross Domestic Product (GDP) for Australia,Millions of Domestic Currency,Quarterly,Seasonally Adjusted,1959-07-01,2026-09-07
-PB0000091Q225SBEA,Real Average of GDP and GDI,Percent Change from Preceding Period,Quarterly,Seasonally Adjusted Annual Rate,1947-04-01,2026-09-30
 USMANRQGSP,Real Gross Domestic Product: Manufacturing (31-33) in the United States,Millions of Chained 2017 Dollars,Quarterly,Seasonally Adjusted Annual Rate,2005-01-01,2026-09-30
 NGDPRNSAXDCRUQ,Real Gross Domestic Product (GDP) for Russian Federation,Millions of Domestic Currency,Quarterly,Not Seasonally Adjusted,2003-01-01,2026-11-02
 NGDPSAXDCJPQ,Nominal Gross Domestic Product (GDP) for Japan,Millions of Domestic Currency,Quarterly,Seasonally Adjusted,1994-01-01,2026-09-07
 TXRQGSP,Real Gross Domestic Product: All Industry Total in Texas,Millions of Chained 2017 Dollars,Quarterly,Seasonally Adjusted Annual Rate,2005-01-01,2026-09-30
 A261RX1Q020SBEA,Real gross domestic income,Billions of Chained 2017 Dollars,Quarterly,Seasonally Adjusted Annual Rate,1947-01-01,2026-09-30
 GDPC1CTMLR,"Longer Run FOMC Summary of Economic Projections for the Growth Rate of Real Gross Domestic Product, Central Tendency, Midpoint",Fourth Quarter to Fourth Quarter Percent Change,Not Applicable,Not Seasonally Adjusted,2009-02-18,2026-09-16
+W207RC1Q156SBEA,Net saving as a percentage of gross national income,Percent,Quarterly,Seasonally Adjusted Annual Rate,1947-01-01,2026-11-25
 USAGDPRQPSMEI,National Accounts: GDP by Expenditure: Constant Prices: Gross Domestic Product: Total for United States,Growth rate same period previous year,Quarterly,Seasonally Adjusted,1948-01-01,2026-11-16
+ND000334Q,Real Gross Domestic Product,Billions of Chained 2017 Dollars,Quarterly,Not Seasonally Adjusted,2002-01-01,2026-11-25
 A019RE1Q156NBEA,Shares of gross domestic product: Net exports of goods and services,Percent,Quarterly,Not Seasonally Adjusted,1947-01-01,2026-10-29
 OB000334Q,Real Gross Domestic Product,Percent Change from Quarter One Year Ago,Quarterly,Not Seasonally Adjusted,2003-01-01,2026-10-29
 A014RY2Q224SBEA,Contributions to percent change in real gross domestic product: Gross private domestic investment: Change in private inventories,Percentage Points at Annual Rate,Quarterly,Seasonally Adjusted Annual Rate,1947-04-01,2026-10-29

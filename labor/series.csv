@@ -2,15 +2,15 @@ id,title,units,frequency,seasonal_adjustment,full_history_from,last_updated
 UNRATE,Unemployment Rate,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 PAYEMS,"All Employees, Total Nonfarm",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
 CIVPART,Labor Force Participation Rate,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
-ICSA,Initial Claims,Number,"Weekly, Ending Saturday",Seasonally Adjusted,1967-01-07,2026-11-19
 LES1252881600Q,Employed full time: Median usual weekly real earnings: Wage and salary workers: 16 years and over,1982-84 CPI Adjusted Dollars,Quarterly,Seasonally Adjusted,1979-01-01,2026-10-21
 CES0500000003,"Average Hourly Earnings of All Employees, Total Private",Dollars per Hour,Monthly,Seasonally Adjusted,2006-03-01,2026-11-06
-JTSJOL,Job Openings: Total Nonfarm,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
+ICSA,Initial Claims,Number,"Weekly, Ending Saturday",Seasonally Adjusted,1967-01-07,2026-11-25
 MANEMP,"All Employees, Manufacturing",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
+JTSJOL,Job Openings: Total Nonfarm,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 U6RATE,"Total Unemployed, Plus All Persons Marginally Attached to the Labor Force, Plus Total Employed Part Time for Economic Reasons, as a Percent of the Civilian Labor Force Plus All Persons Marginally Attached to the Labor Force (U-6)",Percent,Monthly,Seasonally Adjusted,1994-01-01,2026-11-06
-CCSA,Continued Claims (Insured Unemployment),Number,"Weekly, Ending Saturday",Seasonally Adjusted,1967-01-07,2026-11-19
 LNS11300060,Labor Force Participation Rate - 25-54 Yrs.,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 OPHNFB,Nonfarm Business Sector: Labor Productivity (Output per Hour) for All Workers,Index 2017=100,Quarterly,Seasonally Adjusted,1947-01-01,2026-11-05
+CCSA,Continued Claims (Insured Unemployment),Number,"Weekly, Ending Saturday",Seasonally Adjusted,1967-01-07,2026-11-25
 TEMPHELPS,"All Employees, Temporary Help Services",Thousands of Persons,Monthly,Seasonally Adjusted,1990-01-01,2026-11-06
 UEMP27OV,Number Unemployed for 27 Weeks & over,Thousands of Persons,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 CLF16OV,Civilian Labor Force Level,Thousands of Persons,Monthly,Seasonally Adjusted,1947-07-01,2026-11-06
@@ -21,23 +21,23 @@ CE16OV,Employment Level,Thousands of Persons,Monthly,Seasonally Adjusted,1947-07
 ECIWAG,Employment Cost Index: Wages and Salaries: Private Industry Workers,Index Dec 2005=100,Quarterly,Seasonally Adjusted,1980-01-01,2026-10-30
 LNS14000006,Unemployment Rate - Black or African American,Percent,Monthly,Seasonally Adjusted,1972-01-01,2026-11-06
 LNS14024887,Unemployment Rate - 16-24 Yrs.,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
-IC4WSA,4-Week Moving Average of Initial Claims,Number,"Weekly, Ending Saturday",Seasonally Adjusted,1967-01-28,2026-11-19
 AHETPI,"Average Hourly Earnings of Production and Nonsupervisory Employees, Total Private",Dollars per Hour,Monthly,Seasonally Adjusted,1964-01-01,2026-11-06
+IC4WSA,4-Week Moving Average of Initial Claims,Number,"Weekly, Ending Saturday",Seasonally Adjusted,1967-01-28,2026-11-25
 CES9091000001,"All Employees, Federal",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
+JTSQUR,Quits: Total Nonfarm,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 LNS11300002,Labor Force Participation Rate - Women,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 USCONS,"All Employees, Construction",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
 LNS12300060,Employment-Population Ratio - 25-54 Yrs.,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 AWHAETP,"Average Weekly Hours of All Employees, Total Private",Hours,Monthly,Seasonally Adjusted,2006-03-01,2026-11-06
-JTSHIR,Hires: Total Nonfarm,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
-JTSQUR,Quits: Total Nonfarm,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
 LNS11300001,Labor Force Participation Rate - Men,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 ADPWNUSNERSA,Total Nonfarm Private Payroll Employment,Persons,Weekly,Seasonally Adjusted,2010-01-02,2026-11-04
 CAUR,Unemployment Rate in California,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
+JTS6200JOL,Job Openings: Health Care and Social Assistance,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 USPRIV,"All Employees, Total Private",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
+JTSHIR,Hires: Total Nonfarm,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 LES1252881500Q,Employed full time: Median usual weekly nominal earnings (second quartile): Wage and salary workers: 16 years and over,Dollars,Quarterly,Seasonally Adjusted,1979-01-01,2026-10-21
 STTMINWGFG,Federal Minimum Wage Rate under the Federal Fair Labor Standards Act,Dollars per Hour,Annual,Not Seasonally Adjusted,1968-01-01,2026-01-01
 UEMPLT5,Number Unemployed for Less Than 5 Weeks,Thousands of Persons,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
-JTS6200JOL,Job Openings: Health Care and Social Assistance,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
 LNS12500000,"Employed, Usually Work Full Time",Thousands of Persons,Monthly,Seasonally Adjusted,1968-01-01,2026-11-06
 PRS85006173,Nonfarm Business Sector: Labor Share for All Workers,Index 2017=100,Quarterly,Seasonally Adjusted,1947-01-01,2026-11-05
 USGOVT,"All Employees, Government",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
@@ -47,7 +47,6 @@ UEMP15OV,Number Unemployed for 15 Weeks & over,Thousands of Persons,Monthly,Seas
 UNRATENSA,Unemployment Rate,Percent,Monthly,Not Seasonally Adjusted,1948-01-01,2026-11-06
 HOANBS,Nonfarm Business Sector: Hours Worked for All Workers,Index 2017=100,Quarterly,Seasonally Adjusted,1947-01-01,2026-11-05
 IRSTCI01JPM156N,Interest Rates: Immediate Rates (< 24 Hours): Call Money/Interbank Rate: Total for Japan,Percent,Monthly,Not Seasonally Adjusted,1985-07-01,2026-11-16
-JTSHIL,Hires: Total Nonfarm,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
 LNS11324230,Labor Force Participation Rate - 55 Yrs. & over,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 PRS85006092,Nonfarm Business Sector: Labor Productivity (Output per Hour) for All Workers,Percent Change at Annual Rate,Quarterly,Seasonally Adjusted,1947-04-01,2026-11-05
 ECIALLCIV,Employment Cost Index: Total compensation: All Civilian,Index Dec 2005=100,Quarterly,Seasonally Adjusted,2001-01-01,2026-10-30
@@ -60,37 +59,35 @@ UEMP15T26,Number Unemployed for 15-26 Weeks,Thousands of Persons,Monthly,Seasona
 UEMPMEAN,Average Weeks Unemployed,Weeks,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 CES2023610001,"All Employees, Residential Building Construction",Thousands of Persons,Monthly,Seasonally Adjusted,1985-01-01,2026-11-06
 CES3000000008,"Average Hourly Earnings of Production and Nonsupervisory Employees, Manufacturing",Dollars per Hour,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
-ICNSA,Initial Claims,Number,"Weekly, Ending Saturday",Not Seasonally Adjusted,1967-01-07,2026-11-19
 LNS11300012,Labor Force Participation Rate - 16-19 Yrs.,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 LNS14000024,Unemployment Rate - 20 Yrs. & over,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 LNS15000000,Not in Labor Force,Thousands of Persons,Monthly,Seasonally Adjusted,1975-01-01,2026-11-06
-RESPPLLOPNWW,Liabilities and Capital: Liabilities: Earnings Remittances Due to the U.S. Treasury: Wednesday Level,Millions of U.S. Dollars,"Weekly, As of Wednesday",Not Seasonally Adjusted,2002-12-18,2026-11-19
 UEMP5TO14,Number Unemployed for 5-14 Weeks,Thousands of Persons,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 AWHNONAG,"Average Weekly Hours of Production and Nonsupervisory Employees, Total Private",Hours,Monthly,Seasonally Adjusted,1964-01-01,2026-11-06
-CC4WSA,4-Week Moving Average of Continued Claims (Insured Unemployment),Number,"Weekly, Ending Saturday",Seasonally Adjusted,1967-01-28,2026-11-19
 CES0500000011,"Average Weekly Earnings of All Employees, Total Private",Dollars per Week,Monthly,Seasonally Adjusted,2006-03-01,2026-11-06
-JTSJOR,Job Openings: Total Nonfarm,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
+JTSHIL,Hires: Total Nonfarm,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 ALURN,Unemployment Rate in Alabama,Percent,Monthly,Not Seasonally Adjusted,1976-01-01,2026-10-20
+FEDMINNFRWG,Federal Minimum Hourly Wage for Nonfarm Workers for the United States,Dollars per Hour,Monthly,Not Seasonally Adjusted,1938-10-01,2026-11-30
 FLUR,Unemployment Rate in Florida,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 LNU02073395,Employment Level - Foreign Born,Thousands of Persons,Monthly,Not Seasonally Adjusted,2007-01-01,2026-11-06
 NYUR,Unemployment Rate in New York,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 PAYNSA,"All Employees, Total Nonfarm",Thousands of Persons,Monthly,Not Seasonally Adjusted,1939-01-01,2026-11-06
 CGBD2534,"Unemployment Rate - College Graduates - Bachelor's Degree, 25 to 34 years",Percent,Monthly,Not Seasonally Adjusted,2000-01-01,2026-11-06
 ECICONWAG,Employment Cost Index: Wages and Salaries: Private Industry Workers: Construction,Index Dec 2005=100,Quarterly,Seasonally Adjusted,2001-01-01,2026-10-30
-FEDMINNFRWG,Federal Minimum Hourly Wage for Nonfarm Workers for the United States,Dollars per Hour,Monthly,Not Seasonally Adjusted,1938-10-01,2026-10-30
 FRBATLWGT3MMAUMHWGO,3-Month Moving Average of Unweighted Median Hourly Wage Growth: Overall,Percent Change from Year Ago,Monthly,Not Seasonally Adjusted,1997-01-01,2026-10-09
+JTSJOR,Job Openings: Total Nonfarm,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 CES2000000003,"Average Hourly Earnings of All Employees, Construction",Dollars per Hour,Monthly,Seasonally Adjusted,2006-03-01,2026-11-06
 LBSNSA01,Labor Force Participation Rate for Alabama,Percent,Monthly,Not Seasonally Adjusted,1976-01-01,2026-10-20
 OPHMFG,Manufacturing Sector: Labor Productivity (Output per Hour) for All Workers,Index 2017=100,Quarterly,Seasonally Adjusted,1949-01-01,2026-11-05
+RESPPLLOPNWW,Liabilities and Capital: Liabilities: Earnings Remittances Due to the U.S. Treasury: Wednesday Level,Millions of U.S. Dollars,"Weekly, As of Wednesday",Not Seasonally Adjusted,2002-12-18,2026-11-27
 ULCNFB,Nonfarm Business Sector: Unit Labor Costs for All Workers,Index 2017=100,Quarterly,Seasonally Adjusted,1947-01-01,2026-11-05
 ADPMNUSNERSA,Total Nonfarm Private Payroll Employment,Persons,Monthly,Seasonally Adjusted,2010-01-01,2026-11-04
 ALUR,Unemployment Rate in Alabama,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 CES4348400001,"All Employees, Truck Transportation",Thousands of Persons,Monthly,Seasonally Adjusted,1990-01-01,2026-11-06
 CIU2023211000000I,Employment Cost Index: Wages and salaries for Private industry workers in Aircraft manufacturing,Index Dec 2005=100,Quarterly,Not Seasonally Adjusted,2001-01-01,2026-10-30
+ICNSA,Initial Claims,Number,"Weekly, Ending Saturday",Not Seasonally Adjusted,1967-01-07,2026-11-25
 LRUN64TTJPM156S,Infra-Annual Labor Statistics: Unemployment Rate Total: From 15 to 64 Years for Japan,Percent,Monthly,Seasonally Adjusted,1970-01-01,2026-11-16
 PRS85006091,Nonfarm Business Sector: Labor Productivity (Output per Hour) for All Workers,Percent Change from Quarter One Year Ago,Quarterly,Seasonally Adjusted,1948-01-01,2026-11-05
-JTS2300JOL,Job Openings: Construction,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
-JTS3000JOL,Job Openings: Manufacturing,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
 LNS14000036,Unemployment Rate - 20-24 Yrs.,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 LNS14027662,"Unemployment Rate - Bachelor's Degree and Higher, 25 Yrs. & over",Percent,Monthly,Seasonally Adjusted,1992-01-01,2026-11-06
 USPBS,"All Employees, Professional and Business Services",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
@@ -103,21 +100,21 @@ LNS14000003,Unemployment Rate - White,Percent,Monthly,Seasonally Adjusted,1954-0
 LNS14000009,Unemployment Rate - Hispanic or Latino,Percent,Monthly,Seasonally Adjusted,1973-03-01,2026-11-06
 U4RATE,"Total Unemployed Plus Discouraged Workers, as a Percent of the Civilian Labor Force Plus Discouraged Workers (U-4)",Percent,Monthly,Seasonally Adjusted,1994-01-01,2026-11-06
 AWHMAN,"Average Weekly Hours of Production and Nonsupervisory Employees, Manufacturing",Hours,Monthly,Seasonally Adjusted,1932-01-01,2026-11-06
-JTSQUL,Quits: Total Nonfarm,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
 LNS13025703,"Of Total Unemployed, Percent Unemployed 27 Weeks & over",Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 USINFO,"All Employees, Information",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
-A576RC1,"Compensation of Employees, Received: Wage and Salary Disbursements",Billions of Dollars,Monthly,Seasonally Adjusted Annual Rate,1959-01-01,2026-10-29
 AWOTMAN,"Average Weekly Overtime Hours of Production and Nonsupervisory Employees, Manufacturing",Hours,Monthly,Seasonally Adjusted,1956-01-01,2026-11-06
 CALOSA7URN,"Unemployment Rate in Los Angeles County, CA",Percent,Monthly,Not Seasonally Adjusted,1990-01-01,2026-09-30
 CES1021210001,"All Employees, Coal Mining",Thousands of Persons,Monthly,Seasonally Adjusted,1985-01-01,2026-11-06
 LNS14000002,Unemployment Rate - Women,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 U5RATE,"Total Unemployed, Plus Discouraged Workers, Plus All Other Persons Marginally Attached to the Labor Force, as a Percent of the Civilian Labor Force Plus All Persons Marginally Attached to the Labor Force (U-5)",Percent,Monthly,Seasonally Adjusted,1994-01-01,2026-11-06
 ULCMFG,Manufacturing Sector: Unit Labor Costs for All Workers,Index 2017=100,Quarterly,Seasonally Adjusted,1949-01-01,2026-11-05
+CC4WSA,4-Week Moving Average of Continued Claims (Insured Unemployment),Number,"Weekly, Ending Saturday",Seasonally Adjusted,1967-01-28,2026-11-25
 CES3133600101,"All Employees, Motor Vehicles and Parts",Thousands of Persons,Monthly,Seasonally Adjusted,1990-01-01,2026-11-06
 CES6562000101,"All Employees, Health Care",Thousands of Persons,Monthly,Seasonally Adjusted,1990-01-01,2026-11-06
 CGBD2024,"Unemployment Rate - College Graduates - Bachelor's Degree, 20 to 24 years",Percent,Monthly,Not Seasonally Adjusted,2000-01-01,2026-11-06
 CIU2013000000000I,Employment Cost Index: Total compensation for Private industry workers in Manufacturing,Index Dec 2005=100,Quarterly,Not Seasonally Adjusted,2001-01-01,2026-10-30
 FRBKCLMCILA,"KC Fed Labor Market Conditions Index, Level of Activity Indicator",Index,Monthly,Seasonally Adjusted,1992-01-01,2026-11-10
+JTSQUL,Quits: Total Nonfarm,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 LNU01073395,Civilian Labor Force Level - Foreign Born,Thousands of Persons,Monthly,Not Seasonally Adjusted,2007-01-01,2026-11-06
 LRUNTTTTCAM156S,Infra-Annual Labor Statistics: Unemployment Rate Total: 15 Years or over for Canada,Percent,Monthly,Seasonally Adjusted,1955-01-01,2026-11-16
 SMU01000000500000003,Average Hourly Earnings of All Employees: Total Private in Alabama,Dollars per Hour,Monthly,Not Seasonally Adjusted,2007-01-01,2026-10-20
@@ -133,6 +130,7 @@ UEMPMED,Median Weeks Unemployed,Weeks,Monthly,Seasonally Adjusted,1967-07-01,202
 USLAH,"All Employees, Leisure and Hospitality",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
 ALMFGN,All Employees: Manufacturing in Alabama,Thousands of Persons,Monthly,Not Seasonally Adjusted,1990-01-01,2026-10-20
 GANAN,All Employees: Total Nonfarm in Georgia,Thousands of Persons,Monthly,Not Seasonally Adjusted,1939-01-01,2026-10-20
+JTS3000JOL,Job Openings: Manufacturing,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 LANAN,All Employees: Total Nonfarm in Louisiana,Thousands of Persons,Monthly,Not Seasonally Adjusted,1939-01-01,2026-10-20
 LAURN,Unemployment Rate in Louisiana,Percent,Monthly,Not Seasonally Adjusted,1976-01-01,2026-10-20
 LNS14000001,Unemployment Rate - Men,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
@@ -153,7 +151,7 @@ MOUR,Unemployment Rate in Missouri,Percent,Monthly,Seasonally Adjusted,1976-01-0
 MSNAN,All Employees: Total Nonfarm in Mississippi,Thousands of Persons,Monthly,Not Seasonally Adjusted,1939-01-01,2026-10-20
 SMU01000003000000003,Average Hourly Earnings of All Employees: Manufacturing in Alabama,Dollars per Hour,Monthly,Not Seasonally Adjusted,2007-01-01,2026-10-20
 USTRADE,"All Employees, Retail Trade",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
-CCNSA,Continued Claims (Insured Unemployment),Number,"Weekly, Ending Saturday",Not Seasonally Adjusted,1967-01-07,2026-11-19
+A576RC1,"Compensation of Employees, Received: Wage and Salary Disbursements",Billions of Dollars,Monthly,Seasonally Adjusted Annual Rate,1959-01-01,2026-11-25
 CIU2010000000000I,Employment Cost Index: Total compensation for Private industry workers in All industries and occupations,Index Dec 2005=100,Quarterly,Not Seasonally Adjusted,2001-01-01,2026-10-30
 ECIMANWAG,Employment Cost Index: Wages and Salaries: Private Industry Workers: Manufacturing,Index Dec 2005=100,Quarterly,Seasonally Adjusted,2001-01-01,2026-10-30
 LNU02026620,Multiple Jobholders as a Percent of Employed,Percent,Monthly,Not Seasonally Adjusted,1994-01-01,2026-11-06
@@ -178,7 +176,7 @@ STTMINWGTX,State Minimum Wage Rate for Texas,Dollars per Hour,Annual,Not Seasona
 WIUR,Unemployment Rate in Wisconsin,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 ALNA,All Employees: Total Nonfarm in Alabama,Thousands of Persons,Monthly,Seasonally Adjusted,1990-01-01,2026-10-20
 CANA,All Employees: Total Nonfarm in California,Thousands of Persons,Monthly,Seasonally Adjusted,1990-01-01,2026-10-20
-JTS540099JOL,Job Openings: Professional and Business Services,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
+JTS2300JOL,Job Openings: Construction,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 LFWA64TTJPM647S,Infra-Annual Labor Statistics: Working-Age Population Total: From 15 to 64 Years for Japan,Persons,Monthly,Seasonally Adjusted,1970-01-01,2026-11-16
 LNU01375379,"Labor Force Participation Rate - With No Disability, 65 Years and over",Percent,Monthly,Not Seasonally Adjusted,2008-06-01,2026-11-06
 ORUR,Unemployment Rate in Oregon,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
@@ -221,6 +219,7 @@ SMU22000000500000003,Average Hourly Earnings of All Employees: Total Private in 
 STTMINWGNY,State Minimum Wage Rate for New York,Dollars per Hour,Annual,Not Seasonally Adjusted,1968-01-01,2026-01-01
 WAUR,Unemployment Rate in Washington,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 FLMIAM6URN,"Unemployment Rate in Miami-Dade County, FL",Percent,Monthly,Not Seasonally Adjusted,1990-01-01,2026-09-30
+JTS1000QUR,Quits: Total Private,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 LNS14027659,"Unemployment Rate - Less Than a High School Diploma, 25 Yrs. & over",Percent,Monthly,Seasonally Adjusted,1992-01-01,2026-11-06
 LNU01373395,Labor Force Participation Rate - Foreign Born,Percent,Monthly,Not Seasonally Adjusted,2007-01-01,2026-11-06
 LNU01373413,Labor Force Participation Rate - Native Born,Percent,Monthly,Not Seasonally Adjusted,2007-01-01,2026-11-06
@@ -257,7 +256,6 @@ HOUS448URN,"Unemployment Rate in Houston-The Woodlands-Sugar Land, TX (MSA)",Per
 ILURN,Unemployment Rate in Illinois,Percent,Monthly,Not Seasonally Adjusted,1970-01-01,2026-10-20
 INUR,Unemployment Rate in Indiana,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 IRSTCI01BRM156N,Interest Rates: Immediate Rates (< 24 Hours): Call Money/Interbank Rate: Total for Brazil,Percent,Monthly,Not Seasonally Adjusted,1996-10-01,2026-11-16
-JTS1000JOL,Job Openings: Total Private,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
 LBSSA13,Labor Force Participation Rate for Georgia,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 LES1252882800Q,Employed full time: Median usual weekly real earnings: Wage and salary workers: 16 years and over: Women,1982-84 CPI Adjusted Dollars,Quarterly,Seasonally Adjusted,1979-01-01,2026-10-21
 LNS12300012,Employment-Population Ratio - 16-19 Yrs.,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
@@ -267,6 +265,7 @@ SMU28000003000000003,Average Hourly Earnings of All Employees: Manufacturing in 
 STTMINWGVA,State Minimum Wage Rate for Virginia,Dollars per Hour,Annual,Not Seasonally Adjusted,1976-01-01,2026-01-01
 WVUR,Unemployment Rate in West Virginia,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 AZUR,Unemployment Rate in Arizona,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
+CCNSA,Continued Claims (Insured Unemployment),Number,"Weekly, Ending Saturday",Not Seasonally Adjusted,1967-01-07,2026-11-25
 CES0500000030,"Average Weekly Earnings of Production and Nonsupervisory Employees, Total Private",Dollars per Week,Monthly,Seasonally Adjusted,1964-01-01,2026-11-06
 CES6054000001,"All Employees, Professional, Scientific, and Technical Services",Thousands of Persons,Monthly,Seasonally Adjusted,1990-01-01,2026-11-06
 CES7072200001,"All Employees, Food Services and Drinking Places",Thousands of Persons,Monthly,Seasonally Adjusted,1990-01-01,2026-11-06
@@ -276,6 +275,7 @@ CIU2015400000000I,"Employment Cost Index: Total compensation for Private industr
 CTUR,Unemployment Rate in Connecticut,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 DALL148URN,"Unemployment Rate in Dallas-Fort Worth-Arlington, TX (MSA)",Percent,Monthly,Not Seasonally Adjusted,1990-01-01,2026-09-30
 IRSTCI01EZM156N,Interest Rates: Immediate Rates (< 24 Hours): Call Money/Interbank Rate: Total for Euro Area (19 Countries),Percent,Monthly,Not Seasonally Adjusted,1994-01-01,2026-02-16
+JTS540099JOL,Job Openings: Professional and Business Services,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 LBSSA01,Labor Force Participation Rate for Alabama,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 LNU01300001,Labor Force Participation Rate - Men,Percent,Monthly,Not Seasonally Adjusted,1948-01-01,2026-11-06
 LRHUTTTTESM156S,Infra-Annual Labor Statistics: Monthly Unemployment Rate Total: 15 Years or over for Spain,Percent,Monthly,Seasonally Adjusted,1986-04-01,2026-11-16
@@ -291,8 +291,6 @@ CEU0500000008,"Average Hourly Earnings of Production and Nonsupervisory Employee
 FRBKCLMCIM,"KC Fed Labor Market Conditions Index, Momentum Indicator",Index,Monthly,Seasonally Adjusted,1992-01-01,2026-11-10
 IRSTCI01AUM156N,Interest Rates: Immediate Rates (< 24 Hours): Call Money/Interbank Rate: Total for Australia,Percent,Monthly,Not Seasonally Adjusted,1990-08-01,2026-11-16
 IRSTCI01INM156N,Interest Rates: Immediate Rates (< 24 Hours): Call Money/Interbank Rate: Total for India,Percent,Monthly,Not Seasonally Adjusted,1968-01-01,2026-11-16
-JTS1000QUR,Quits: Total Private,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
-JTS7000JOL,Job Openings: Leisure and Hospitality,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
 LEU0252881500Q,Employed full time: Median usual weekly nominal earnings (second quartile): Wage and salary workers: 16 years and over,Dollars,Quarterly,Not Seasonally Adjusted,1979-01-01,2026-10-21
 LNS12027714,"Employment Level - All Industries Self-Employed, Unincorporated",Thousands of Persons,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 LNS12300001,Employment-Population Ratio - Men,Percent,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
@@ -331,10 +329,6 @@ CES5051800001,"All Employees, Computing Infrastructure Providers, Data Processin
 CGMD25O,"Unemployment Rate - College Graduates - Master's Degree, 25 years and over",Percent,Monthly,Not Seasonally Adjusted,2000-01-01,2026-11-06
 CIS2015400000000I,"Employment Cost Index: Total compensation for Private industry workers in Professional, scientific, and technical services",Index Dec 2005=100,Quarterly,Seasonally Adjusted,2003-01-01,2026-10-30
 IAUR,Unemployment Rate in Iowa,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
-JTS1000HIL,Hires: Total Private,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
-JTU5100JOL,Job Openings: Information,Level in Thousands,Monthly,Not Seasonally Adjusted,2000-12-01,2026-11-03
-JTU5200JOL,Job Openings: Finance and Insurance,Level in Thousands,Monthly,Not Seasonally Adjusted,2000-12-01,2026-11-03
-JTUJOL,Job Openings: Total Nonfarm,Level in Thousands,Monthly,Not Seasonally Adjusted,2000-12-01,2026-11-03
 LASV832URN,"Unemployment Rate in Las Vegas-Henderson-Paradise, NV (MSA)",Percent,Monthly,Not Seasonally Adjusted,1990-01-01,2026-09-30
 LBSNSA06,Labor Force Participation Rate for California,Percent,Monthly,Not Seasonally Adjusted,1976-01-01,2026-10-20
 LBSSA28,Labor Force Participation Rate for Mississippi,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
@@ -347,7 +341,6 @@ STTMINWGCO,State Minimum Wage Rate for Colorado,Dollars per Hour,Annual,Not Seas
 STTMINWGMN,State Minimum Wage Rate for Minnesota,Dollars per Hour,Annual,Not Seasonally Adjusted,1968-01-01,2026-01-01
 STTMINWGOK,State Minimum Wage Rate for Oklahoma,Dollars per Hour,Annual,Not Seasonally Adjusted,1968-01-01,2026-01-01
 W209RC1,"Compensation of employees, received",Billions of Dollars,Monthly,Seasonally Adjusted Annual Rate,1959-01-01,2026-10-29
-WLAD,Liabilities and Capital: Liabilities: Other Liabilities and Accrued Dividends (Includes the Liability for Earnings Remittances Due to the U.S. Treasury): Wednesday Level,Millions of U.S. Dollars,"Weekly, As of Wednesday",Not Seasonally Adjusted,2002-12-18,2026-11-19
 ADPMNUSNERNSA,Total Nonfarm Private Payroll Employment,Persons,Monthly,Not Seasonally Adjusted,2010-01-01,2026-11-04
 AKUR,Unemployment Rate in Alaska,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 ATLA013URN,"Unemployment Rate in Atlanta-Sandy Springs-Roswell, GA (MSA)",Percent,Monthly,Not Seasonally Adjusted,1990-01-01,2026-09-30
@@ -360,7 +353,6 @@ CEU4348400001,"All Employees, Truck Transportation",Thousands of Persons,Monthly
 DCDIST5URN,Unemployment Rate in the District of Columbia,Percent,Monthly,Not Seasonally Adjusted,1976-01-01,2026-09-30
 GAMFG,All Employees: Manufacturing in Georgia,Thousands of Persons,Monthly,Seasonally Adjusted,1990-01-01,2026-10-20
 IRSTCI01MXM156N,Interest Rates: Immediate Rates (< 24 Hours): Call Money/Interbank Rate: Total for Mexico,Percent,Monthly,Not Seasonally Adjusted,1975-08-01,2026-11-16
-JTS540099HIR,Hires: Professional and Business Services,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
 LANA,All Employees: Total Nonfarm in Louisiana,Thousands of Persons,Monthly,Seasonally Adjusted,1990-01-01,2026-10-20
 LNS13000001,Unemployment Level - Men,Thousands of Persons,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 LNU01000000,Civilian Labor Force Level,Thousands of Persons,Monthly,Not Seasonally Adjusted,1948-01-01,2026-11-06
@@ -380,7 +372,6 @@ CES6000000003,"Average Hourly Earnings of All Employees, Professional and Busine
 CES6500000003,"Average Hourly Earnings of All Employees, Private Education and Health Services",Dollars per Hour,Monthly,Seasonally Adjusted,2006-03-01,2026-11-06
 DENV708URN,"Unemployment Rate in Denver-Aurora-Lakewood, CO (MSA)",Percent,Monthly,Not Seasonally Adjusted,1990-01-01,2026-09-30
 IRSTCI01KRM156N,Interest Rates: Immediate Rates (< 24 Hours): Call Money/Interbank Rate: Total for Korea,Percent,Monthly,Not Seasonally Adjusted,1991-01-01,2026-11-16
-JTS1000HIR,Hires: Total Private,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
 LEU0252881600Q,Employed full time: Median usual weekly real earnings: Wage and salary workers: 16 years and over,1982-84 CPI Adjusted Dollars,Quarterly,Not Seasonally Adjusted,1979-01-01,2026-10-21
 LRUNTTTTAUQ156S,Infra-Annual Labor Statistics: Unemployment Rate Total: 15 Years or over for Australia,Percent,Quarterly,Seasonally Adjusted,1966-07-01,2026-11-16
 NYBRON5URN,"Unemployment Rate in Bronx County, NY",Percent,Monthly,Not Seasonally Adjusted,1990-01-01,2026-09-30
@@ -401,6 +392,8 @@ CIU2023000500000I,"Employment Cost Index: Wages and salaries for Private industr
 DMANEMP,"All Employees, Durable Goods",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
 GDICOMP,"Gross Domestic Income: Compensation of Employees, Paid",Billions of Dollars,Quarterly,Seasonally Adjusted Annual Rate,1947-01-01,2026-10-29
 IRSTCI01TRM156N,Interest Rates: Immediate Rates (< 24 Hours): Call Money/Interbank Rate: Total for Turkey,Percent,Monthly,Not Seasonally Adjusted,1986-05-01,2026-11-16
+JTS540099HIR,Hires: Professional and Business Services,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
+JTS7000JOL,Job Openings: Leisure and Hospitality,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 KYUR,Unemployment Rate in Kentucky,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 LNS12027662,"Employment Level - Bachelor's Degree and Higher, 25 Yrs. & over",Thousands of Persons,Monthly,Seasonally Adjusted,1992-01-01,2026-11-06
 LNS12032195,"Employment Level - Part-Time for Economic Reasons, Slack Work or Business Conditions, All Industries",Thousands of Persons,Monthly,Seasonally Adjusted,1955-05-01,2026-11-06
@@ -424,7 +417,7 @@ FRBATLWGTUMHWG83O,Unweighted Median Hourly Wage Growth (1983): Overall,Percent C
 HIUR,Unemployment Rate in Hawaii,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 ILCOOK1URN,"Unemployment Rate in Cook County, IL",Percent,Monthly,Not Seasonally Adjusted,1990-01-01,2026-09-30
 IRSTCI01GBM156N,Interest Rates: Immediate Rates (< 24 Hours): Call Money/Interbank Rate: Total for United Kingdom,Percent,Monthly,Not Seasonally Adjusted,1978-01-01,2026-11-16
-JTS3000HIL,Hires: Manufacturing,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
+JTU5100JOL,Job Openings: Information,Level in Thousands,Monthly,Not Seasonally Adjusted,2000-12-01,2026-12-01
 LBSSA26,Labor Force Participation Rate for Michigan,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 LNS11300003,Labor Force Participation Rate - White,Percent,Monthly,Seasonally Adjusted,1954-01-01,2026-11-06
 LNS11300009,Labor Force Participation Rate - Hispanic or Latino,Percent,Monthly,Seasonally Adjusted,1973-03-01,2026-11-06
@@ -436,7 +429,7 @@ NASH947URN,"Unemployment Rate in Nashville-Davidson--Murfreesboro, TN (MSA)",Per
 PRS85006172,Nonfarm Business Sector: Labor Share for All Workers,Percent Change at Annual Rate,Quarterly,Seasonally Adjusted,1947-04-01,2026-09-03
 STTMINWGUT,State Minimum Wage Rate for Utah,Dollars per Hour,Annual,Not Seasonally Adjusted,1968-01-01,2026-01-01
 TAMP312URN,"Unemployment Rate in Tampa-St. Petersburg-Clearwater, FL (MSA)",Percent,Monthly,Not Seasonally Adjusted,1990-01-01,2026-09-30
-TLSWDCONS,Total Construction Spending: Sewage and Waste Disposal in the United States,Millions of Dollars,Monthly,Seasonally Adjusted Annual Rate,2002-01-01,2026-11-02
+TLSWDCONS,Total Construction Spending: Sewage and Waste Disposal in the United States,Millions of Dollars,Monthly,Seasonally Adjusted Annual Rate,2002-01-01,2026-12-01
 WBUSAPPWNSAUS,Business Applications with Planned Wages for the United States,Number,"Weekly, Ending Saturday",Not Seasonally Adjusted,2006-01-07,2026-11-12
 WYUR,Unemployment Rate in Wyoming,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 CES6054160001,"All Employees, Management, Scientific, and Technical Consulting Services",Thousands of Persons,Monthly,Seasonally Adjusted,1990-01-01,2026-11-06
@@ -447,7 +440,7 @@ CIS2025400000000I,"Employment Cost Index: Wages and salaries for Private industr
 FMPSA,Average Probability of U.S. Workers Making Employer to Employer Transitions,Percent,Monthly,Seasonally Adjusted,1995-10-01,2026-11-13
 FRBATLWGT12MMUMHWGWD1WP,12-Month Moving Average of Unweighted Median Hourly Wage Growth: Wage Distribution: 1st to 25th Wage Percentile,Percent Change from Year Ago,Monthly,Not Seasonally Adjusted,1997-01-01,2026-10-09
 IRSTCI01CAM156N,Interest Rates: Immediate Rates (< 24 Hours): Call Money/Interbank Rate: Total for Canada,Percent,Monthly,Not Seasonally Adjusted,1975-01-01,2026-11-16
-JTS9000JOL,Job Openings: Government,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
+JTS1000JOL,Job Openings: Total Private,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 LNS12000002,Employment Level - Women,Thousands of Persons,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 LNS12000036,Employment Level - 20-24 Yrs.,Thousands of Persons,Monthly,Seasonally Adjusted,1948-01-01,2026-11-06
 LNS12300003,Employment-Population Ratio - White,Percent,Monthly,Seasonally Adjusted,1954-01-01,2026-11-06
@@ -462,6 +455,7 @@ STTMINWGNV,State Minimum Wage Rate for Nevada,Dollars per Hour,Annual,Not Season
 ULCBS,Business Sector: Unit Labor Costs for All Workers,Index 2017=100,Quarterly,Seasonally Adjusted,1947-01-01,2026-11-05
 UNRATEMDLR,"Longer Run FOMC Summary of Economic Projections for the Civilian Unemployment Rate, Median",Percent,Not Applicable,Not Seasonally Adjusted,2015-06-17,2026-09-16
 VTUR,Unemployment Rate in Vermont,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
+WLAD,Liabilities and Capital: Liabilities: Other Liabilities and Accrued Dividends (Includes the Liability for Earnings Remittances Due to the U.S. Treasury): Wednesday Level,Millions of U.S. Dollars,"Weekly, As of Wednesday",Not Seasonally Adjusted,2002-12-18,2026-11-27
 AHEMAN,"Average Hourly Earnings of Production and Nonsupervisory Employees, Manufacturing",Dollars per Hour,Monthly,Not Seasonally Adjusted,1939-01-01,2026-11-06
 CAORAN7URN,"Unemployment Rate in Orange County, CA",Percent,Monthly,Not Seasonally Adjusted,1990-01-01,2026-09-30
 CES6562440001,"All Employees, Child Care Services",Thousands of Persons,Monthly,Seasonally Adjusted,1985-01-01,2026-11-06
@@ -471,6 +465,7 @@ CIU2020000000000I,Employment Cost Index: Wages and salaries for Private industry
 FLCONS,All Employees: Construction in Florida,Thousands of Persons,Monthly,Seasonally Adjusted,1990-01-01,2026-10-20
 IDUR,Unemployment Rate in Idaho,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 JACK212URN,"Unemployment Rate in Jacksonville, FL (MSA)",Percent,Monthly,Not Seasonally Adjusted,1990-01-01,2026-09-30
+JTU5200JOL,Job Openings: Finance and Insurance,Level in Thousands,Monthly,Not Seasonally Adjusted,2000-12-01,2026-12-01
 LBSSA12,Labor Force Participation Rate for Florida,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 LBSSA48,Labor Force Participation Rate for Texas,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 LCEAMN01JPM661S,Hourly Earnings: Earnings: Economic Activity: Manufacturing: Total Economy for Japan,Index 2015=100,Monthly,Seasonally Adjusted,1955-01-01,2026-10-15
@@ -515,9 +510,7 @@ CIU2010000520000I,Employment Cost Index: Total compensation for Private industry
 CIU2023000000000I,Employment Cost Index: Wages and salaries for Private industry workers in Manufacturing,Index Dec 2005=100,Quarterly,Not Seasonally Adjusted,2001-01-01,2026-10-30
 CMWRUR,Unemployment Rate in Midwest Census Region,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 COVEMP,Covered Employment,Number,"Weekly, Ending Saturday",Not Seasonally Adjusted,1971-01-02,2026-11-19
-JTS3000QUR,Quits: Manufacturing,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
-JTS4400JOL,Job Openings: Retail Trade,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
-JTU480099JOL,"Job Openings: Transportation, Warehousing, and Utilities",Level in Thousands,Monthly,Not Seasonally Adjusted,2000-12-01,2026-11-03
+JTUJOL,Job Openings: Total Nonfarm,Level in Thousands,Monthly,Not Seasonally Adjusted,2000-12-01,2026-12-01
 LBSSA25,Labor Force Participation Rate for Massachusetts,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 LBSSA51,Labor Force Participation Rate for Virginia,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 LEU0252919100Q,Employed full time: Median usual weekly nominal earnings (second quartile): Wage and salary workers: Bachelor's degree only: 25 years and over,Dollars,Quarterly,Not Seasonally Adjusted,2000-01-01,2026-10-21
@@ -560,8 +553,6 @@ EMELPSA,Monthly Transition Rate of Prime-Age U.S. Workers From Employment to Non
 FLPUTN7URN,"Unemployment Rate in Putnam County, FL",Percent,Monthly,Not Seasonally Adjusted,1990-01-01,2026-09-30
 FRBATLWGT3MMAWMHWGO,3-Month Moving Average of Weighted Median Hourly Wage Growth: Overall,Percent Change from Year Ago,Monthly,Not Seasonally Adjusted,1997-01-01,2026-10-09
 IRSTCI01CLM156N,Interest Rates: Immediate Rates (< 24 Hours): Call Money/Interbank Rate: Total for Chile,Percent,Monthly,Not Seasonally Adjusted,1996-01-01,2026-10-15
-JTS2300HIL,Hires: Construction,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-11-03
-JTUHIL,Hires: Total Nonfarm,Level in Thousands,Monthly,Not Seasonally Adjusted,2000-12-01,2026-11-03
 LBSSA39,Labor Force Participation Rate for Ohio,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 LBSSA42,Labor Force Participation Rate for Pennsylvania,Percent,Monthly,Seasonally Adjusted,1976-01-01,2026-10-20
 LEU0252916700Q,Employed full time: Median usual weekly nominal earnings (second quartile): Wage and salary workers: Less than a High School diploma: 25 years and over,Dollars,Quarterly,Not Seasonally Adjusted,2000-01-01,2026-10-21
@@ -588,8 +579,17 @@ SDUR,Unemployment Rate in South Dakota,Percent,Monthly,Seasonally Adjusted,1976-
 SMU36935610500000003,"Average Hourly Earnings of All Employees: Total Private in New York City, NY",Dollars per Hour,Monthly,Not Seasonally Adjusted,2007-01-01,2026-10-20
 TXURN,Unemployment Rate in Texas,Percent,Monthly,Not Seasonally Adjusted,1976-01-01,2026-10-20
 USSERV,"All Employees, Other Services",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
+JTS1000HIL,Hires: Total Private,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
+JTS3000HIL,Hires: Manufacturing,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
+JTS3000QUR,Quits: Manufacturing,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
+JTS9000JOL,Job Openings: Government,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
 CES1021000001,"All Employees, Mining, Quarrying, and Oil and Gas Extraction",Thousands of Persons,Monthly,Seasonally Adjusted,1958-01-01,2026-11-06
+JTS1000HIR,Hires: Total Private,Rate,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
+JTUHIL,Hires: Total Nonfarm,Level in Thousands,Monthly,Not Seasonally Adjusted,2000-12-01,2026-12-01
 STTMINWGKY,State Minimum Wage Rate for Kentucky,Dollars per Hour,Annual,Not Seasonally Adjusted,1968-01-01,2026-01-01
+JTS4400JOL,Job Openings: Retail Trade,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
+JTS2300HIL,Hires: Construction,Level in Thousands,Monthly,Seasonally Adjusted,2000-12-01,2026-12-01
+JTU480099JOL,"Job Openings: Transportation, Warehousing, and Utilities",Level in Thousands,Monthly,Not Seasonally Adjusted,2000-12-01,2026-12-01
 LRUN64TTUSQ156S,Infra-Annual Labor Statistics: Unemployment Rate Total: From 15 to 64 Years for United States,Percent,Quarterly,Seasonally Adjusted,1970-01-01,2026-08-17
 NDMANEMP,"All Employees, Nondurable Goods",Thousands of Persons,Monthly,Seasonally Adjusted,1939-01-01,2026-11-06
 CES0600000007,"Average Weekly Hours of Production and Nonsupervisory Employees, Goods-Producing",Hours,Monthly,Seasonally Adjusted,1947-01-01,2026-11-06
